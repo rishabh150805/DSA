@@ -1,21 +1,19 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-        unordered_map<int, int> mp;
+        unordered_map<int, int> presumCnt;
 
-        mp[0] = 1;
+        presumCnt[0] = 1;
 
-        int sum = 0;
+        int presum = 0;
         int ans = 0;
 
         for (int num : nums) {
-            sum += num;
+            presum += num;
 
-            if (mp.find(sum - k) != mp.end()) {
-                ans += mp[sum - k];
-            }
+            ans+= presumCnt[presum - k];
 
-            mp[sum]++;
+            presumCnt[presum] += 1;
         }
 
         return ans;
