@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/rishabh150805/DSA/tree/master/0706-design-hashmap) |
 | [0929-unique-email-addresses](https://github.com/rishabh150805/DSA/tree/master/0929-unique-email-addresses) |
 | [1512-number-of-good-pairs](https://github.com/rishabh150805/DSA/tree/master/1512-number-of-good-pairs) |
+| [2034-stock-price-fluctuation](https://github.com/rishabh150805/DSA/tree/master/2034-stock-price-fluctuation) |
 | [2404-most-frequent-even-element](https://github.com/rishabh150805/DSA/tree/master/2404-most-frequent-even-element) |
 | [2540-minimum-common-value](https://github.com/rishabh150805/DSA/tree/master/2540-minimum-common-value) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/rishabh150805/DSA/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/rishabh150805/DSA/tree/master/0912-sort-an-array) |
+| [2034-stock-price-fluctuation](https://github.com/rishabh150805/DSA/tree/master/2034-stock-price-fluctuation) |
 | [2679-sum-in-a-matrix](https://github.com/rishabh150805/DSA/tree/master/2679-sum-in-a-matrix) |
 ## Merge Sort
 |  |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/rishabh150805/DSA/tree/master/0155-min-stack) |
 | [0706-design-hashmap](https://github.com/rishabh150805/DSA/tree/master/0706-design-hashmap) |
+| [2034-stock-price-fluctuation](https://github.com/rishabh150805/DSA/tree/master/2034-stock-price-fluctuation) |
 ## Hash Function
 |  |
 | ------- |
@@ -239,4 +242,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/rishabh150805/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Data Stream
+|  |
+| ------- |
+| [2034-stock-price-fluctuation](https://github.com/rishabh150805/DSA/tree/master/2034-stock-price-fluctuation) |
+## Ordered Set
+|  |
+| ------- |
+| [2034-stock-price-fluctuation](https://github.com/rishabh150805/DSA/tree/master/2034-stock-price-fluctuation) |
 <!---LeetCode Topics End-->
