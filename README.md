@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/rishabh150805/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/rishabh150805/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/rishabh150805/DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [2000-reverse-prefix-of-word](https://github.com/rishabh150805/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rishabh150805/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rishabh150805/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/rishabh150805/DSA/tree/master/2200-find-all-k-distant-indices-in-an-array) |
@@ -218,12 +219,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/rishabh150805/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/rishabh150805/DSA/tree/master/0344-reverse-string) |
 | [0929-unique-email-addresses](https://github.com/rishabh150805/DSA/tree/master/0929-unique-email-addresses) |
+| [2000-reverse-prefix-of-word](https://github.com/rishabh150805/DSA/tree/master/2000-reverse-prefix-of-word) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rishabh150805/DSA/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rishabh150805/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/rishabh150805/DSA/tree/master/0155-min-stack) |
+| [2000-reverse-prefix-of-word](https://github.com/rishabh150805/DSA/tree/master/2000-reverse-prefix-of-word) |
 ## Bracket Sequences
 |  |
 | ------- |
