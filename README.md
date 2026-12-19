@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/rishabh150805/DSA/tree/master/2540-minimum-common-value) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/rishabh150805/DSA/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/rishabh150805/DSA/tree/master/2697-lexicographically-smallest-palindrome) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/rishabh150805/DSA/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 ## Binary Search
 |  |
 | ------- |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/rishabh150805/DSA/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/rishabh150805/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/rishabh150805/DSA/tree/master/2697-lexicographically-smallest-palindrome) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/rishabh150805/DSA/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 ## Stack
 |  |
 | ------- |
